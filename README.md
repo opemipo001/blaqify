@@ -1,22 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Blaqify
 
-# Run and deploy your AI Studio app
+**Transform files. Simplify work.**
 
-This contains everything you need to run your app locally.
+Blaqify is an all-in-one, 100% offline PDF and document studio for Android. Convert, scan, merge, split, compress, view, and securely sign documents directly on your device — with no cloud uploads, no watermarks, and no account required.
 
-View your app in AI Studio: https://ai.studio/apps/5b6b6cb9-2579-448c-ac89-1a75b4311cfd
+## Download Blaqify
+- **Official Website:** https://opemipo001.github.io/blaqify/
+- **Direct Android APK:** https://github.com/opemipo001/blaqify/releases/download/latest/Blaqify.apk
 
-## Run Locally
+## Key Features
+- **Scan to PDF** — Capture multi-page documents with Enhanced, B&W, or Original filters
+- **Image to PDF** — Combine photos into A4, US Letter, or fit-to-image PDFs
+- **Office to PDF** — Convert Word (`.docx`), Excel (`.xlsx`, `.csv`), and PowerPoint (`.pptx`) to PDF
+- **PDF to Office** — Convert PDFs back to editable Word, Excel, and PowerPoint files
+- **Merge, Split & Compress PDF** — Organize and shrink PDFs locally on your phone
+- **Secure Sign & Verify** — Draw or type signatures, place them on any page, and seal PDFs with a tamper-evident SHA-256 digest
+- **Open Directly from WhatsApp** — Tap any PDF, document, or image in WhatsApp and open it in Blaqify
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+## Privacy
+All file processing, scanning, and document signing happen 100% offline on your Android device. Your files are never uploaded to external servers.
 
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
-7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+## Contact
+Questions or support: bankoleabdulsalam2@gmail.com
