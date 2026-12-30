@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://opemipo001.github.io/blaqify/sitemap.xml

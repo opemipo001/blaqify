@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Blaqify — Transform files. Simplify work. | Offline PDF &amp; Document
+      Studio for Android
+    </title>
+    <meta
+      name="description"
+      content="Download Blaqify for Android. Convert images, Word, Excel, and PowerPoint to and from PDF, scan documents with your camera, merge, split, compress, and securely sign PDFs 100% offline."
+    />
+    <meta
+      name="keywords"
+      content="Blaqify, Blaqify app, PDF converter Android, scan to PDF, image to PDF, PDF to Word, PDF to Excel, merge PDF, split PDF, compress PDF, sign PDF offline"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0F1117" />
+
+    <!-- Open Graph / WhatsApp & Social Sharing Preview -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Blaqify — Transform files. Simplify work."
+    />
+    <meta
+      property="og:description"
+      content="All-in-one private Android PDF & Office document studio. Convert, scan, merge, split, compress, view, and cryptographically sign PDFs 100% offline."
+    />
+    <meta property="og:image" content="./blaqify-icon.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Blaqify — Transform files. Simplify work."
+    />
+    <meta
+      name="twitter:description"
+      content="Convert, scan, merge, split, compress, and sign PDFs 100% offline on Android."
+    />
+    <meta name="twitter:image" content="./blaqify-icon.png" />
+
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="apple-touch-icon" href="./blaqify-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google Search Rich Result Schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Blaqify",
+        "alternateName": "Blaqify PDF & Document Studio",
+        "operatingSystem": "Android",
+        "applicationCategory": "ProductivityApplication",
+        "description": "Transform files. Simplify work. Offline Android app to scan to PDF, convert images, Word, Excel, and PowerPoint to and from PDF, merge, split, compress, view, and securely sign documents.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --bg: #0d0f14;
+        --surface: #151821;
+        --surface-2: #1c202c;
+        --border: rgba(255, 255, 255, 0.09);
+        --text: #f5f7fb;
+        --muted: #a3abbe;
+        --cyan: #24b4f5;
+        --violet: #7c5cff;
+        --crimson: #e04f45;
+        --teal: #3ac2d6;
+        --green: #38c985;
+        --radius: 20px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+          sans-serif;
+        background: radial-gradient(
+            900px 520px at 82% -10%,
+            rgba(36, 180, 245, 0.16),
+            transparent 60%
+          ),
+          radial-gradient(
+            700px 460px at 12% 8%,
+            rgba(124, 92, 255, 0.16),
+            transparent 60%
+          ),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 22px;
+      }
+
+      /* Navbar */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        backdrop-filter: blur(14px);
+        background: rgba(13, 15, 20, 0.78);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 72px;
+        gap: 16px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: var(--text);
+      }
+      .brand img {
+        width: 40px;
+        height: 40px;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+      }
+      .brand-name {
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+      }
+      .brand-sub {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .nav-links a {
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 0.92rem;
+        font-weight: 500;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--text);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 13px 24px;
+        border-radius: 14px;
+        font-weight: 600;
+        font-size: 0.96rem;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.16s ease, box-shadow 0.2s ease, opacity 0.2s;
+        border: 1px solid transparent;
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+      .btn-primary {
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+        color: #ffffff;
+        box-shadow: 0 10px 30px rgba(74, 134, 255, 0.28);
+      }
+      .btn-secondary {
+        background: var(--surface-2);
+        color: var(--text);
+        border-color: var(--border);
+      }
+
+      /* Hero */
+      .hero {
+        padding: 76px 0 60px;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 44px;
+        align-items: center;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(56, 201, 133, 0.12);
+        color: var(--green);
+        border: 1px solid rgba(56, 201, 133, 0.28);
+        padding: 6px 14px;
+        border-radius: 999px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        margin-bottom: 18px;
+      }
+      h1 {
+        font-family: "Outfit", sans-serif;
+        font-size: clamp(2.4rem, 5vw, 3.65rem);
+        line-height: 1.07;
+        letter-spacing: -0.03em;
+        margin-bottom: 14px;
+      }
+      .gradient-text {
+        background: linear-gradient(120deg, #5fd3ff 0%, #9e82ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .hero-sub {
+        font-size: 1.12rem;
+        color: var(--muted);
+        max-width: 540px;
+        margin-bottom: 28px;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 20px;
+      }
+      .meta-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+      .mono {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.8rem;
+      }
+
+      /* Hero Showcase Card */
+      .showcase {
+        background: linear-gradient(160deg, #191d29, #11141c);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        padding: 28px;
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        text-align: center;
+      }
+      .showcase-icon {
+        width: 112px;
+        height: 112px;
+        border-radius: 26px;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 14px 36px rgba(36, 180, 245, 0.22);
+        margin-bottom: 16px;
+      }
+      .showcase h2 {
+        font-family: "Outfit", sans-serif;
+        font-size: 1.65rem;
+        margin-bottom: 4px;
+      }
+      .showcase p {
+        color: var(--muted);
+        font-size: 0.92rem;
+        margin-bottom: 20px;
+      }
+      .badge-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+      .mini-badge {
+        background: rgba(255, 255, 255, 0.06);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-size: 0.78rem;
+        color: var(--text);
+      }
+
+      /* Sections */
+      section {
+        padding: 54px 0;
+      }
+      .section-head {
+        max-width: 640px;
+        margin-bottom: 30px;
+      }
+      .section-head h2 {
+        font-family: "Outfit", sans-serif;
+        font-size: clamp(1.7rem, 3.2vw, 2.25rem);
+        margin-bottom: 8px;
+        letter-spacing: -0.02em;
+      }
+      .section-head p {
+        color: var(--muted);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 20px;
+        transition: border-color 0.2s, transform 0.18s;
+      }
+      .card:hover {
+        border-color: rgba(95, 211, 255, 0.35);
+        transform: translateY(-2px);
+      }
+      .tag {
+        display: inline-block;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.72rem;
+        padding: 4px 8px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        background: rgba(36, 180, 245, 0.14);
+        color: #6fd4ff;
+      }
+      .tag.office {
+        background: rgba(56, 201, 133, 0.14);
+        color: #67e2a5;
+      }
+      .tag.pdf {
+        background: rgba(224, 79, 69, 0.16);
+        color: #ff8e85;
+      }
+      .tag.sign {
+        background: rgba(58, 194, 214, 0.16);
+        color: #75e2f2;
+      }
+      .card h3 {
+        font-family: "Outfit", sans-serif;
+        font-size: 1.12rem;
+        margin-bottom: 6px;
+      }
+      .card p {
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      /* Install Steps */
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .step-num {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, var(--cyan), var(--violet));
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Outfit", sans-serif;
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      /* Trust Banner */
+      .trust-box {
+        background: linear-gradient(
+          135deg,
+          rgba(29, 91, 107, 0.28),
+          rgba(124, 92, 255, 0.16)
+        );
+        border: 1px solid rgba(99, 190, 210, 0.28);
+        border-radius: 24px;
+        padding: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 22px;
+      }
+      .trust-box h2 {
+        font-family: "Outfit", sans-serif;
+        font-size: 1.65rem;
+        margin-bottom: 6px;
+      }
+      .trust-box p {
+        color: var(--muted);
+        max-width: 580px;
+      }
+
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 32px 0 48px;
+        color: var(--muted);
+        font-size: 0.88rem;
+      }
+      .footer-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 14px;
+      }
+      footer a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      footer a:hover {
+        color: var(--text);
+      }
+
+      @media (max-width: 860px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding-top: 44px;
+        }
+        .grid,
+        .steps {
+          grid-template-columns: 1fr 1fr;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+      @media (max-width: 560px) {
+        .grid,
+        .steps {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a href="#top" class="brand">
+          <img src="./blaqify-icon.png" alt="Blaqify app icon" />
+          <span>
+            <span class="brand-name">Blaqify</span>
+            <span class="brand-sub">Transform files. Simplify work.</span>
+          </span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#features">Tools</a>
+          <a href="#install">How to Install</a>
+          <a href="#privacy">Privacy</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="mailto:bankoleabdulsalam2@gmail.com">Contact Us</a>
+        </nav>
+
+        <a
+          class="btn btn-primary"
+          href="https://github.com/opemipo001/blaqify/releases/download/latest/Blaqify.apk"
+          download="Blaqify.apk"
+          >Download APK</a
+        >
+      </div>
+    </header>
+
+    <main id="top" class="container">
+      <section class="hero">
+        <div>
+          <div class="pill">100% Offline &amp; Private • Free for Android</div>
+          <h1>
+            <span class="gradient-text">Blaqify</span><br />
+            Transform files.<br />
+            Simplify work.
+          </h1>
+          <p class="hero-sub">
+            Convert images, Word, Excel, and PowerPoint to and from PDF, scan
+            paper pages with your camera, merge, split, compress, view files
+            from WhatsApp, and cryptographically sign documents — all privately
+            on your Android device.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://github.com/opemipo001/blaqify/releases/download/latest/Blaqify.apk"
+              download="Blaqify.apk"
+            >
+              Download Blaqify (.APK)
+            </a>
+            <a class="btn btn-secondary" href="#install">Install Guide</a>
+          </div>
+          <div class="meta-strip">
+            <span>Android 7.0+ (API 24)</span>
+            <span>•</span>
+            <span>No account required</span>
+            <span>•</span>
+            <span class="mono">com.Blaqify.vpxkqm</span>
+          </div>
+        </div>
+
+        <div class="showcase">
+          <img
+            class="showcase-icon"
+            src="./blaqify-icon.png"
+            alt="Blaqify dark mode icon"
+          />
+          <h2>Blaqify</h2>
+          <p>Transform files. Simplify work.</p>
+          <div class="badge-row">
+            <span class="mini-badge">Scan to PDF</span>
+            <span class="mini-badge">Word / Excel / PPT ↔ PDF</span>
+            <span class="mini-badge">Merge &amp; Split</span>
+            <span class="mini-badge">Compress PDF</span>
+            <span class="mini-badge">SHA-256 Sign &amp; Verify</span>
+            <span class="mini-badge">Open from WhatsApp</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="features">
+        <div class="section-head">
+          <h2>12 Document Tools in One Clean Studio</h2>
+          <p>
+            Everything processes directly on your phone — no uploads, no
+            watermarks, and no subscription paywalls.
+          </p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <span class="tag">SCAN → PDF</span>
+            <h3>Scan to PDF</h3>
+            <p>
+              Snap single or multi-page documents with your camera, apply
+              Enhanced or B&amp;W scan filters, and export crisp PDFs.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag">IMG → PDF</span>
+            <h3>Image to PDF</h3>
+            <p>
+              Combine gallery photos into clean A4, US Letter, or fit-to-image
+              PDFs with custom ordering and orientation.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag office">OFFICE → PDF</span>
+            <h3>Word, Excel &amp; PowerPoint to PDF</h3>
+            <p>
+              Turn DOCX documents, XLSX/CSV spreadsheets, and PPTX slide decks
+              into shareable PDF files offline.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag office">PDF → OFFICE</span>
+            <h3>PDF to Word, Excel &amp; PowerPoint</h3>
+            <p>
+              Extract PDF text into editable DOCX files, tables into XLSX
+              spreadsheets, and pages into 16:9 PPTX slides.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag pdf">ORGANIZE</span>
+            <h3>Merge, Split &amp; Compress PDF</h3>
+            <p>
+              Losslessly merge multiple PDFs, extract custom page ranges, or
+              shrink file sizes with 3 compression levels.
+            </p>
+          </article>
+          <article class="card">
+            <span class="tag sign">SEAL &amp; SIGN</span>
+            <h3>Secure Signing &amp; WhatsApp Viewer</h3>
+            <p>
+              Open files straight from WhatsApp, drag &amp; resize hand-drawn or
+              typed signatures, and seal PDFs with a verifiable SHA-256 digest.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="install">
+        <div class="section-head">
+          <h2>How to Install Blaqify on Android</h2>
+          <p>Installing directly takes less than 30 seconds.</p>
+        </div>
+        <div class="steps">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Download the APK</h3>
+            <p>
+              Tap <strong>Download Blaqify (.APK)</strong> above on your Android
+              phone to save the installer.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Allow Browser Installs</h3>
+            <p>
+              Tap the downloaded file. If prompted once by Android, toggle on
+              <strong>Install unknown apps</strong> for Chrome.
+            </p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Open &amp; Transform Files</h3>
+            <p>
+              Tap <strong>Install</strong>, open Blaqify, or tap any
+              PDF/document in WhatsApp and choose <strong>Blaqify</strong>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <div class="trust-box">
+          <div>
+            <h2>Private by Design</h2>
+            <p>
+              Blaqify never uploads your contracts, photos, spreadsheets, or
+              signatures to any server. All conversions and cryptographic
+              SHA-256 seals happen strictly on your phone.
+            </p>
+          </div>
+          <a class="btn btn-secondary" href="./privacy.html"
+            >Read Privacy Policy</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-row">
+        <span>© 2026 Blaqify — Transform files. Simplify work.</span>
+        <div style="display: flex; gap: 18px">
+          <a href="#features">Tools</a>
+          <a href="#install">Install Guide</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="mailto:bankoleabdulsalam2@gmail.com">Contact Us</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
