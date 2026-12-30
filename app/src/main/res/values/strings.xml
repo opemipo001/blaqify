@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Blaqify</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_sign">Sign</string>
+    <string name="nav_files">Files</string>
+
+    <string name="studio_tagline">Transform files. Simplify work.</string>
+    <string name="studio_hero_title">Craft, Convert &amp; Sign</string>
+    <string name="studio_hero_subtitle">100% private offline PDF and Office tools with cryptographic integrity seals.</string>
+    <string name="search_tools_placeholder">Search tools (e.g. Word, Split, Sign)</string>
+
+    <string name="section_to_pdf">Convert to PDF</string>
+    <string name="section_from_pdf">Convert from PDF</string>
+    <string name="section_organize">Organize &amp; Optimize</string>
+    <string name="section_security">Secure Signing</string>
+
+    <string name="tool_scan_to_pdf">Scan to PDF</string>
+    <string name="tool_scan_to_pdf_desc">Snap documents with your camera &amp; save as PDF</string>
+    <string name="tool_image_to_pdf">Image to PDF</string>
+    <string name="tool_image_to_pdf_desc">Combine photos into crisp PDF pages</string>
+    <string name="tool_word_to_pdf">Word to PDF</string>
+    <string name="tool_word_to_pdf_desc">Turn DOCX documents into clean PDFs</string>
+    <string name="tool_excel_to_pdf">Excel to PDF</string>
+    <string name="tool_excel_to_pdf_desc">Render XLSX &amp; CSV sheets into tables</string>
+    <string name="tool_ppt_to_pdf">PowerPoint to PDF</string>
+    <string name="tool_ppt_to_pdf_desc">Export PPTX decks to widescreen PDFs</string>
+
+    <string name="tool_pdf_to_word">PDF to Word</string>
+    <string name="tool_pdf_to_word_desc">Extract text into editable DOCX files</string>
+    <string name="tool_pdf_to_excel">PDF to Excel</string>
+    <string name="tool_pdf_to_excel_desc">Extract rows &amp; tables into XLSX sheets</string>
+    <string name="tool_pdf_to_ppt">PDF to PowerPoint</string>
+    <string name="tool_pdf_to_ppt_desc">Convert PDF pages into PPTX slides</string>
+
+    <string name="tool_merge_pdf">Merge PDF</string>
+    <string name="tool_merge_pdf_desc">Combine multiple PDFs in custom order</string>
+    <string name="tool_split_pdf">Split PDF</string>
+    <string name="tool_split_pdf_desc">Extract page ranges or single pages</string>
+    <string name="tool_compress_pdf">Compress PDF</string>
+    <string name="tool_compress_pdf_desc">Reduce file size while preserving clarity</string>
+
+    <string name="tool_sign_pdf">Sign Document</string>
+    <string name="tool_sign_pdf_desc">Place hand-drawn or typed signatures with SHA-256 tamper-evident seal</string>
+
+    <string name="action_back">Back</string>
+    <string name="action_share">Share</string>
+    <string name="action_export">Save copy</string>
+    <string name="action_preview">Preview</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_verify">Verify seal</string>
+    <string name="action_select_files">Select files</string>
+    <string name="action_select_images">Select photos</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="empty_files_title">Your vault is ready</string>
+    <string name="empty_files_desc">Converted, merged, split, compressed, and signed documents appear here for instant preview and sharing.</string>
+    <string name="empty_signatures_title">No saved signatures yet</string>
+    <string name="empty_signatures_desc">Draw or type a signature once to reuse it securely across all your documents.</string>
+</resources>

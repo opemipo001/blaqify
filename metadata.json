@@ -1,0 +1,6 @@
+{
+  "name": "Blaqify",
+  "description": "Transform files. Simplify work. Convert images and Office files to and from PDF, merge, split, compress, and securely sign documents on-device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
